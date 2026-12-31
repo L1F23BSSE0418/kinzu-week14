@@ -41,6 +41,5 @@ jobs:
         run: docker build --no-cache -t l1f23bsse0418/kinzu-week14:latest .
 
       - name: List Docker Images
-        run: docker images
-er Images
         run: docker image ls
+
